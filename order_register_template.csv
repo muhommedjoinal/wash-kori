@@ -1,0 +1,2 @@
+Order_ID,Date,Customer_Code,Name,Phone,Mode,Area,Weight_kg,Price_per_kg,Delivery_Fee,Total,Status,Due_Date,Special_Instructions,Payment_Status
+WK-DHK-0001,,,,Drop-off,,,,,,,,Booked,,Unpaid

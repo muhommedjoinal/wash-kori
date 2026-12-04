@@ -1,0 +1,4 @@
+// Replace placeholders before publishing.
+const CONFIG={whatsappNumber:"8801713490029",serviceArea:"Pallabi, Mirpur-12, Dhaka, Bangladesh",businessName:"Wash Kori"};
+function bookingLink(){const message=`Hello ${CONFIG.businessName}! I would like to enquire about laundry service and request a quotation.\nName:\nPhone:\nOption: Drop-off / Doorstep pickup\nArea: ${CONFIG.serviceArea}\nPreferred date/time:\nEstimated weight (kg):\nSpecial instructions:`;return `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;}
+document.querySelectorAll("#book1,#book2,#bookQuote").forEach(el=>el.href=bookingLink());document.getElementById("year").textContent=new Date().getFullYear();
